@@ -1,0 +1,228 @@
+{
+  "mode": "collected",
+  "generatedAt": "2026-03-25T18:24:09.708Z",
+  "projectRoot": "/Users/vishnukrishnan/Developer/endpoint-tester",
+  "outputDir": "/Users/vishnukrishnan/Developer/endpoint-tester/agent-sessions",
+  "windowMinutes": 90,
+  "cutoffTime": "2026-03-25T16:54:08.889Z",
+  "providers": {
+    "codex": {
+      "found": 1,
+      "copied": 1,
+      "skippedReason": null,
+      "artifacts": [
+        {
+          "provider": "codex",
+          "sourcePath": "/Users/vishnukrishnan/.codex/sessions/2026/03/25/rollout-2026-03-25T22-28-27-019d25ee-eab3-74f2-a60d-f1a1aafb3f91.jsonl",
+          "copiedPath": "codex/2026/03/25/rollout-2026-03-25T22-28-27-019d25ee-eab3-74f2-a60d-f1a1aafb3f91.jsonl",
+          "timestampUsed": "2026-03-25T17:52:14.014Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        }
+      ]
+    },
+    "claude": {
+      "found": 6,
+      "copied": 6,
+      "skippedReason": null,
+      "artifacts": [
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747.jsonl",
+          "timestampUsed": "2026-03-25T16:58:45.438Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        },
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747/subagents/agent-afdc306ca59a424b5.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747/subagents/agent-afdc306ca59a424b5.jsonl",
+          "timestampUsed": "2026-03-25T16:58:45.652Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        },
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1.jsonl",
+          "timestampUsed": "2026-03-25T18:23:53.474Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        },
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1/subagents/agent-abb54b14c659c0956.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1/subagents/agent-abb54b14c659c0956.jsonl",
+          "timestampUsed": "2026-03-25T17:47:07.274Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        },
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374.jsonl",
+          "timestampUsed": "2026-03-25T17:13:40.514Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        },
+        {
+          "provider": "claude",
+          "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374/subagents/agent-ac1259e0db2b5bbe5.jsonl",
+          "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374/subagents/agent-ac1259e0db2b5bbe5.jsonl",
+          "timestampUsed": "2026-03-25T16:54:23.562Z",
+          "type": "session_jsonl",
+          "metadata": {
+            "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+          }
+        }
+      ]
+    },
+    "opencode": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/vishnukrishnan/Library/Application Support/opencode/opencode.db",
+      "artifacts": []
+    },
+    "cursor": {
+      "found": 1,
+      "copied": 2,
+      "skippedReason": null,
+      "artifacts": [
+        {
+          "provider": "cursor",
+          "sourcePath": "/Users/vishnukrishnan/Library/Application Support/Cursor/User/workspaceStorage/7b799b6781f260ed3dabdd2b92bec2fd/workspace.json",
+          "copiedPath": "cursor/7b799b6781f260ed3dabdd2b92bec2fd/workspace.json",
+          "timestampUsed": "2026-03-25T18:23:13.176Z",
+          "type": "workspace_metadata",
+          "metadata": {
+            "matchedFolders": [
+              "/Users/vishnukrishnan/Developer/endpoint-tester"
+            ]
+          }
+        },
+        {
+          "provider": "cursor",
+          "sourcePath": "/Users/vishnukrishnan/Library/Application Support/Cursor/User/workspaceStorage/7b799b6781f260ed3dabdd2b92bec2fd/state.vscdb",
+          "copiedPath": "cursor/7b799b6781f260ed3dabdd2b92bec2fd/state.vscdb",
+          "timestampUsed": "2026-03-25T18:23:13.176Z",
+          "type": "workspace_state",
+          "metadata": {
+            "matchedFolders": [
+              "/Users/vishnukrishnan/Developer/endpoint-tester"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "provider": "codex",
+      "sourcePath": "/Users/vishnukrishnan/.codex/sessions/2026/03/25/rollout-2026-03-25T22-28-27-019d25ee-eab3-74f2-a60d-f1a1aafb3f91.jsonl",
+      "copiedPath": "codex/2026/03/25/rollout-2026-03-25T22-28-27-019d25ee-eab3-74f2-a60d-f1a1aafb3f91.jsonl",
+      "timestampUsed": "2026-03-25T17:52:14.014Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747.jsonl",
+      "timestampUsed": "2026-03-25T16:58:45.438Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747/subagents/agent-afdc306ca59a424b5.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/0e34c5d3-248f-419c-8901-5d9eedbe9747/subagents/agent-afdc306ca59a424b5.jsonl",
+      "timestampUsed": "2026-03-25T16:58:45.652Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1.jsonl",
+      "timestampUsed": "2026-03-25T18:23:53.474Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1/subagents/agent-abb54b14c659c0956.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/2cdb2528-8cc0-42f9-976a-d6eac3d17db1/subagents/agent-abb54b14c659c0956.jsonl",
+      "timestampUsed": "2026-03-25T17:47:07.274Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374.jsonl",
+      "timestampUsed": "2026-03-25T17:13:40.514Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "claude",
+      "sourcePath": "/Users/vishnukrishnan/.claude/projects/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374/subagents/agent-ac1259e0db2b5bbe5.jsonl",
+      "copiedPath": "claude/-Users-vishnukrishnan-Developer-endpoint-tester/7105f94d-7fb9-4cba-88b4-faf9f639b374/subagents/agent-ac1259e0db2b5bbe5.jsonl",
+      "timestampUsed": "2026-03-25T16:54:23.562Z",
+      "type": "session_jsonl",
+      "metadata": {
+        "cwd": "/Users/vishnukrishnan/Developer/endpoint-tester"
+      }
+    },
+    {
+      "provider": "cursor",
+      "sourcePath": "/Users/vishnukrishnan/Library/Application Support/Cursor/User/workspaceStorage/7b799b6781f260ed3dabdd2b92bec2fd/workspace.json",
+      "copiedPath": "cursor/7b799b6781f260ed3dabdd2b92bec2fd/workspace.json",
+      "timestampUsed": "2026-03-25T18:23:13.176Z",
+      "type": "workspace_metadata",
+      "metadata": {
+        "matchedFolders": [
+          "/Users/vishnukrishnan/Developer/endpoint-tester"
+        ]
+      }
+    },
+    {
+      "provider": "cursor",
+      "sourcePath": "/Users/vishnukrishnan/Library/Application Support/Cursor/User/workspaceStorage/7b799b6781f260ed3dabdd2b92bec2fd/state.vscdb",
+      "copiedPath": "cursor/7b799b6781f260ed3dabdd2b92bec2fd/state.vscdb",
+      "timestampUsed": "2026-03-25T18:23:13.176Z",
+      "type": "workspace_state",
+      "metadata": {
+        "matchedFolders": [
+          "/Users/vishnukrishnan/Developer/endpoint-tester"
+        ]
+      }
+    }
+  ],
+  "totalArtifacts": 9
+}

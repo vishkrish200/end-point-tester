@@ -1,0 +1,840 @@
+{
+  "timestamp": "2026-03-25T18:01:07.164Z",
+  "total_endpoints": 16,
+  "results": [
+    {
+      "tool_slug": "GMAIL_LIST_MESSAGES",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned list of messages (22 items) from /gmail/v1/users/me/messages.",
+      "response_body": {
+        "messages": [
+          {
+            "id": "19d2626921c6a852",
+            "threadId": "19d2626895162b07"
+          },
+          {
+            "id": "19d2626895162b07",
+            "threadId": "19d2626895162b07"
+          },
+          {
+            "id": "19d26268890e09c9",
+            "threadId": "19d26268890e09c9"
+          },
+          {
+            "id": "19d2624c119a44b9",
+            "threadId": "19d2624c119a44b9"
+          },
+          {
+            "id": "19d2624c08b11645",
+            "threadId": "19d2624c08b11645"
+          },
+          "...(17 more items truncated)"
+        ],
+        "resultSizeEstimate": 22
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_SEND_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/send",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"19d26283ca12d85e\" from /gmail/v1/users/me/messages/send.",
+      "response_body": {
+        "id": "19d26283ca12d85e",
+        "threadId": "19d26283ca12d85e",
+        "labelIds": [
+          "SENT"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.send"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_LABELS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/labels",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned list of labels (14 items) from /gmail/v1/users/me/labels.",
+      "response_body": {
+        "labels": [
+          {
+            "id": "CHAT",
+            "name": "[redacted]",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "SENT",
+            "name": "[redacted]",
+            "type": "system"
+          },
+          {
+            "id": "INBOX",
+            "name": "[redacted]",
+            "type": "system"
+          },
+          {
+            "id": "IMPORTANT",
+            "name": "[redacted]",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "TRASH",
+            "name": "[redacted]",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          "...(9 more items truncated)"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.labels"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_PROFILE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/profile",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — GET /gmail/v1/users/me/profile succeeded.",
+      "response_body": {
+        "emailAddress": "[redacted]",
+        "messagesTotal": 22,
+        "threadsTotal": 20,
+        "historyId": "3236"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_CREATE_DRAFT",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/drafts",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"r8930471663432802864\" from /gmail/v1/users/me/drafts.",
+      "response_body": {
+        "id": "r8930471663432802864",
+        "message": {
+          "id": "19d26283d34b04f6",
+          "threadId": "19d26283d34b04f6",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.compose"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_THREADS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/threads",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned list of threads (22 items) from /gmail/v1/users/me/threads.",
+      "response_body": {
+        "threads": [
+          {
+            "id": "19d26283d34b04f6",
+            "snippet": "[redacted]",
+            "historyId": "3238"
+          },
+          {
+            "id": "19d26283ca12d85e",
+            "snippet": "[redacted]",
+            "historyId": "3250"
+          },
+          {
+            "id": "19d2626895162b07",
+            "snippet": "[redacted]",
+            "historyId": "3181"
+          },
+          {
+            "id": "19d26268890e09c9",
+            "snippet": "[redacted]",
+            "historyId": "3120"
+          },
+          {
+            "id": "19d2624c119a44b9",
+            "snippet": "[redacted]",
+            "historyId": "3140"
+          },
+          "...(17 more items truncated)"
+        ],
+        "resultSizeEstimate": 22
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_FOLDERS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/folders",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "404 Not Found — endpoint does not exist in the API. Path: GET /gmail/v1/users/me/folders",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/gmail/v1/users/me/folders</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_EVENTS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned list of items (5 items) from /calendar/v3/calendars/primary/events.",
+      "response_body": {
+        "kind": "calendar#events",
+        "etag": "\"p327q5bllq2tp60o\"",
+        "summary": "vishnu.test.composio@gmail.com",
+        "description": "",
+        "updated": "2026-03-25T17:59:15.282Z",
+        "timeZone": "Asia/Kolkata",
+        "accessRole": "owner",
+        "defaultReminders": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ],
+        "nextSyncToken": "CI-irrXQu5MDEI-irrXQu5MDGAUgzLWMpgMozLWMpgM=",
+        "items": [
+          {
+            "kind": "calendar#event",
+            "etag": "\"3548914747347998\"",
+            "id": "p5ln4gtp3ikrlup1fss2s1fmos",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=cDVsbjRndHAzaWtybHVwMWZzczJzMWZtb3MgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+            "created": "2026-03-25T16:49:33.000Z",
+            "updated": "2026-03-25T16:49:33.673Z",
+            "summary": "Test Event 3 - Deep Work Block",
+            "description": "Test event created via connector",
+            "creator": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-28T10:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "end": {
+              "dateTime": "2026-03-28T12:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "iCalUID": "p5ln4gtp3ikrlup1fss2s1fmos@google.com",
+            "sequence": 0,
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          },
+          {
+            "kind": "calendar#event",
+            "etag": "\"3548914754601438\"",
+            "id": "s5mrr00mievr2scj5fssk7gq2s",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=czVtcnIwMG1pZXZyMnNjajVmc3NrN2dxMnMgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+            "created": "2026-03-25T16:49:37.000Z",
+            "updated": "2026-03-25T16:49:37.300Z",
+            "summary": "Test Event 4 - Factory Partner Call",
+            "description": "Test event created via connector",
+            "creator": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-30T11:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "end": {
+              "dateTime": "2026-03-30T11:45:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "iCalUID": "s5mrr00mievr2scj5fssk7gq2s@google.com",
+            "sequence": 0,
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          },
+          {
+            "kind": "calendar#event",
+            "etag": "\"3548914759638814\"",
+            "id": "d5b712gft6593b8jfuc5bmbuh4",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=ZDViNzEyZ2Z0NjU5M2I4amZ1YzVibWJ1aDQgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+            "created": "2026-03-25T16:49:39.000Z",
+            "updated": "2026-03-25T16:49:39.819Z",
+            "summary": "Test Event 5 - Weekly Review",
+            "description": "Test event created via connector",
+            "creator": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-31T17:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "end": {
+              "dateTime": "2026-03-31T18:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "iCalUID": "d5b712gft6593b8jfuc5bmbuh4@google.com",
+            "sequence": 0,
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          },
+          {
+            "kind": "calendar#event",
+            "etag": "\"3548914807563134\"",
+            "id": "te3fmr2tpajnldrq42cp4k19mg",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=dGUzZm1yMnRwYWpubGRycTQyY3A0azE5bWcgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+            "created": "2026-03-25T16:49:30.000Z",
+            "updated": "2026-03-25T16:50:03.781Z",
+            "summary": "Test Event 2 - AI Sync",
+            "description": "Test event created via connector",
+            "creator": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-27T14:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "end": {
+              "dateTime": "2026-03-27T15:00:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "iCalUID": "te3fmr2tpajnldrq42cp4k19mg@google.com",
+            "sequence": 0,
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          },
+          {
+            "kind": "calendar#event",
+            "etag": "\"3548923108480382\"",
+            "id": "oh9er49jnv1vqla88grisq2tjg",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=b2g5ZXI0OWpudjF2cWxhODhncmlzcTJ0amcgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+            "created": "2026-03-25T17:59:14.000Z",
+            "updated": "2026-03-25T17:59:14.240Z",
+            "summary": "API Test",
+            "creator": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-26T00:00:00+05:30",
+              "timeZone": "UTC"
+            },
+            "end": {
+              "dateTime": "2026-03-26T01:00:00+05:30",
+              "timeZone": "UTC"
+            },
+            "iCalUID": "oh9er49jnv1vqla88grisq2tjg@google.com",
+            "sequence": 0,
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_CREATE_EVENT",
+      "method": "POST",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"m40k4l5lboputb5273kceno0k0\" from /calendar/v3/calendars/primary/events.",
+      "response_body": {
+        "kind": "calendar#event",
+        "etag": "\"3548923331413310\"",
+        "id": "m40k4l5lboputb5273kceno0k0",
+        "status": "confirmed",
+        "htmlLink": "https://www.google.com/calendar/event?eid=bTQwazRsNWxib3B1dGI1Mjcza2Nlbm8wazAgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+        "created": "2026-03-25T18:01:05.000Z",
+        "updated": "2026-03-25T18:01:05.706Z",
+        "summary": "API Test",
+        "creator": {
+          "email": "[redacted]",
+          "self": true
+        },
+        "organizer": {
+          "email": "[redacted]",
+          "self": true
+        },
+        "start": {
+          "dateTime": "2026-03-26T00:00:00+05:30",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-03-26T01:00:00+05:30",
+          "timeZone": "UTC"
+        },
+        "iCalUID": "m40k4l5lboputb5273kceno0k0@google.com",
+        "sequence": 0,
+        "reminders": {
+          "useDefault": true
+        },
+        "eventType": "default"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_CALENDARS",
+      "method": "GET",
+      "path": "/calendar/v3/users/me/calendarList",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned list of items (2 items) from /calendar/v3/users/me/calendarList.",
+      "response_body": {
+        "kind": "calendar#calendarList",
+        "etag": "\"p327q5bllq2tp60o\"",
+        "nextSyncToken": "CI-irrXQu5MDEh52aXNobnUudGVzdC5jb21wb3Npb0BnbWFpbC5jb20=",
+        "items": [
+          {
+            "kind": "calendar#calendarListEntry",
+            "etag": "\"1774457365372591\"",
+            "id": "vishnu.test.composio@gmail.com",
+            "summary": "vishnu.test.composio@gmail.com",
+            "timeZone": "Asia/Kolkata",
+            "colorId": "14",
+            "backgroundColor": "#9fe1e7",
+            "foregroundColor": "#000000",
+            "selected": true,
+            "accessRole": "owner",
+            "defaultReminders": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ],
+            "notificationSettings": {
+              "notifications": [
+                {
+                  "type": "eventCreation",
+                  "method": "email"
+                },
+                {
+                  "type": "eventChange",
+                  "method": "email"
+                },
+                {
+                  "type": "eventCancellation",
+                  "method": "email"
+                },
+                {
+                  "type": "eventResponse",
+                  "method": "email"
+                }
+              ]
+            },
+            "primary": true,
+            "conferenceProperties": {
+              "allowedConferenceSolutionTypes": [
+                "hangoutsMeet"
+              ]
+            }
+          },
+          {
+            "kind": "calendar#calendarListEntry",
+            "etag": "\"1774457365372591\"",
+            "id": "en.indian#holiday@group.v.calendar.google.com",
+            "summary": "Holidays in India",
+            "description": "Holidays and Observances in India",
+            "timeZone": "Asia/Kolkata",
+            "colorId": "8",
+            "backgroundColor": "#16a765",
+            "foregroundColor": "#000000",
+            "selected": true,
+            "accessRole": "reader",
+            "defaultReminders": [],
+            "conferenceProperties": {
+              "allowedConferenceSolutionTypes": [
+                "hangoutsMeet"
+              ]
+            }
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_REMINDERS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/reminders",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "404 Not Found — endpoint does not exist in the API. Path: GET /calendar/v3/calendars/primary/reminders",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/reminders</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_MESSAGE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages/{messageId}",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"19d2626921c6a852\" from /gmail/v1/users/me/messages/19d2626921c6a852.",
+      "response_body": {
+        "id": "19d2626921c6a852",
+        "threadId": "19d2626895162b07",
+        "labelIds": [
+          "UNREAD",
+          "CATEGORY_UPDATES",
+          "INBOX"
+        ],
+        "snippet": "[redacted]",
+        "payload": {
+          "partId": "",
+          "mimeType": "multipart/report",
+          "filename": "",
+          "headers": [
+            {
+              "name": "[redacted]",
+              "value": "vishnu.test.composio@gmail.com"
+            },
+            {
+              "name": "[redacted]",
+              "value": "by 2002:a05:640c:a711:b0:261:544e:274b with SMTP id i17csp733508eig;        Wed, 25 Mar 2026 10:59:15 -0700 (PDT)"
+            },
+            {
+              "name": "[redacted]",
+              "value": "by 2002:a05:6402:3208:b0:669:2f66:719a with SMTP id 4fb4d7f45d1cf-66a826ee102mr3102611a12.28.1774461555503;        Wed, 25 Mar 2026 10:59:15 -0700 (PDT)"
+            },
+            {
+              "name": "[redacted]",
+              "value": "i=1; a=rsa-sha256; t=1774461555; cv=none;        d=google.com; s=arc-20240605;        b=hG/nsRZAt25ngxVQw4Y92K7BxwFJBW/EZF7rL7PQ+toIY98igEjU7Q7suO6VjFCLCq         /SmRVi0GN5qGMWHYIPvac8SmPjNFpR0JPLtx0Yukh+/sFqlrZzSB2FqIkHcf0NCTBUSm         tb2jARSsDeko72Kt6twIuSHOHAo4adMDZwrBYfDQ3TLlz/cipw/+bqUU+UjVwIQgQ8wo         7H6pm8OY4TRO3NmIKp1YcsrE1HX+H+TKkBIw/diBObbKWwb7c0I4aq+8+x+xwL/8hlZY         RAxgzdgT+09xfitE+9fIhcl/ZVc1inxPtjO0DCXUOLkC0vloC9KcwjJ4HPEdgOP7f28X         J9jg=="
+            },
+            {
+              "name": "[redacted]",
+              "value": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;        h=in-reply-to:references:subject:from:date:message-id:auto-submitted         :to:dkim-signature;        bh=jhwX+08wLzS6peKQrVZ3nP5f8F8RvHcJxUjhF8kDteU=;        fh=dviJJH55e0zFjGUWGxawWL/fFBHzpxRHrDziejOJu0o=;        b=H3YZEaKMgAYD5fOzpyMjkne+j1Ed6vQDyC3LB156B6XZlChqfSme/GYYZxxvCWfARQ         AfEupYzgAr99aJb+hOpfGvHos7nsZkq1O5cQGSgXMu+2SXxcSei1ThX4d2WxSV+rQ/Qh         G3YF11FwJy6Uq0VgWVKl4TNcBTNQfFafXMIGxYjHKhtJkU1TFBEL+LkxWUXEgGvqpxK0         NvbjiYo0Sn9kPt+3hDcxLYdWv186almC6VTLndH2KSul0A9atPwKur+pv/O1lHdT7mie         pnIN3thFl1oUpIKMP4n71jlIvUPg1HM5oUMl97ja5T0PbrW4ddOeH0b4cg4ljL0qWZRV         g9IA==;        dara=google.com"
+            },
+            "...(21 more items truncated)"
+          ],
+          "body": "[redacted]",
+          "parts": [
+            {
+              "partId": "0",
+              "mimeType": "multipart/related",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "[redacted]",
+                  "value": "multipart/related; boundary=\"000000000000aa3935064ddd06f1\""
+                }
+              ],
+              "body": "[redacted]",
+              "parts": [
+                {
+                  "partId": "0.0",
+                  "mimeType": "multipart/alternative",
+                  "filename": "",
+                  "headers": [
+                    {
+                      "name": "[redacted]",
+                      "value": "multipart/alternative; boundary=\"000000000000aa393c064ddd06f2\""
+                    }
+                  ],
+                  "body": "[redacted]",
+                  "parts": [
+                    {
+                      "partId": "0.0.0",
+                      "mimeType": "text/plain",
+                      "filename": "",
+                      "headers": [
+                        {
+                          "name": "[redacted]",
+                          "value": "text/plain; charset=\"UTF-8\""
+                        }
+                      ],
+                      "body": "[redacted]"
+                    },
+                    {
+                      "partId": "0.0.1",
+                      "mimeType": "text/html",
+                      "filename": "",
+                      "headers": [
+                        {
+                          "name": "[redacted]",
+                          "value": "text/html; charset=\"UTF-8\""
+                        }
+                      ],
+                      "body": "[redacted]"
+                    }
+                  ]
+                },
+                {
+                  "partId": "0.1",
+                  "mimeType": "image/png",
+                  "filename": "icon.png",
+                  "headers": [
+                    {
+                      "name": "[redacted]",
+                      "value": "image/png; name=\"icon.png\""
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "attachment; filename=\"icon.png\""
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "base64"
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "<icon.png>"
+                    }
+                  ],
+                  "body": "[redacted]"
+                },
+                {
+                  "partId": "0.2",
+                  "mimeType": "image/png",
+                  "filename": "warning_triangle.png",
+                  "headers": [
+                    {
+                      "name": "[redacted]",
+                      "value": "image/png; name=\"warning_triangle.png\""
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "attachment; filename=\"warning_triangle.png\""
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "base64"
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "<warning_triangle.png>"
+                    }
+                  ],
+                  "body": "[redacted]"
+                }
+              ]
+            },
+            {
+              "partId": "1",
+              "mimeType": "message/delivery-status",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "[redacted]",
+                  "value": "message/delivery-status"
+                }
+              ],
+              "body": "[redacted]",
+              "parts": [
+                {
+                  "partId": "1.0",
+                  "mimeType": "text/plain",
+                  "filename": "",
+                  "headers": [
+                    {
+                      "name": "[redacted]",
+                      "value": "dns; googlemail.com"
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "Wed, 25 Mar 2026 10:59:14 -0700 (PDT)"
+                    },
+                    {
+                      "name": "[redacted]",
+                      "value": "<CAKK0PvG=gSJH0KVbg+XDCD9B_YDvb6gOasq_0XaG5fROZdc8Ow@mail.gmail.com>"
+                    }
+                  ],
+                  "body": "[redacted]"
+                }
+              ]
+            },
+            {
+              "partId": "2",
+              "mimeType": "text/rfc822-headers",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "[redacted]",
+                  "value": "text/rfc822-headers"
+                }
+              ],
+              "body": "[redacted]"
+            }
+          ]
+        },
+        "sizeEstimate": 16282,
+        "historyId": "3181",
+        "internalDate": "1774461555000"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_TRASH_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/trash",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"19d2626921c6a852\" from /gmail/v1/users/me/messages/19d2626921c6a852/trash.",
+      "response_body": {
+        "id": "19d2626921c6a852",
+        "threadId": "19d2626895162b07",
+        "labelIds": [
+          "UNREAD",
+          "TRASH",
+          "CATEGORY_UPDATES"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_ARCHIVE_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/archive",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "404 Not Found — endpoint does not exist in the API. Path: POST /gmail/v1/users/me/messages/19d2626921c6a852/archive",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/gmail/v1/users/me/messages/19d2626921c6a852/archive</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_GET_EVENT",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "200 — Returned resource with id=\"p5ln4gtp3ikrlup1fss2s1fmos\" from /calendar/v3/calendars/primary/events/p5ln4gtp3ikrlup1fss2s1fmos.",
+      "response_body": {
+        "kind": "calendar#event",
+        "etag": "\"3548914747347998\"",
+        "id": "p5ln4gtp3ikrlup1fss2s1fmos",
+        "status": "confirmed",
+        "htmlLink": "https://www.google.com/calendar/event?eid=cDVsbjRndHAzaWtybHVwMWZzczJzMWZtb3MgdmlzaG51LnRlc3QuY29tcG9zaW9AbQ",
+        "created": "2026-03-25T16:49:33.000Z",
+        "updated": "2026-03-25T16:49:33.673Z",
+        "summary": "Test Event 3 - Deep Work Block",
+        "description": "Test event created via connector",
+        "creator": {
+          "email": "[redacted]",
+          "self": true
+        },
+        "organizer": {
+          "email": "[redacted]",
+          "self": true
+        },
+        "start": {
+          "dateTime": "2026-03-28T10:00:00+05:30",
+          "timeZone": "Asia/Kolkata"
+        },
+        "end": {
+          "dateTime": "2026-03-28T12:00:00+05:30",
+          "timeZone": "Asia/Kolkata"
+        },
+        "iCalUID": "p5ln4gtp3ikrlup1fss2s1fmos@google.com",
+        "sequence": 0,
+        "reminders": {
+          "useDefault": true
+        },
+        "eventType": "default"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_DELETE_EVENT",
+      "method": "DELETE",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "valid",
+      "http_status_code": 204,
+      "response_summary": "204 No Content — DELETE /calendar/v3/calendars/primary/events/p5ln4gtp3ikrlup1fss2s1fmos succeeded with no response body.",
+      "response_body": "",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    }
+  ],
+  "summary": {
+    "valid": 13,
+    "invalid_endpoint": 3,
+    "insufficient_scopes": 0,
+    "error": 0
+  }
+}
